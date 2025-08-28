@@ -1,0 +1,23 @@
+table{
+    border: 2px dashed;
+    width: 100%;
+    border-collapse: collapse;
+    height: 100px;
+    text-align: center;
+    vertical-align: middle;
+    padding: 55px;
+    border-bottom: 1px solid blueviolet;
+    
+}
+tr:hover{
+    background-color: beige;
+
+}
+tr:nth-child(even) {
+    background-color: bisque;
+}
+h1{
+    position: sticky;
+    top: 10px;
+    right: ;
+}

@@ -1,0 +1,101 @@
+body{
+    background-color:gray
+}
+h1{
+    background-color: bisque;
+    opacity: 0.9;
+    text-shadow: 5px 5px 5px black;
+}
+#fish{
+    border-left:5px solid tomato;
+}
+#fish{
+    color: bisque;
+}
+#shams{
+    text-align: center;
+}
+#shams{
+    direction: rtl;
+    unicode-bidi: bidi-override;
+    border-style: dashed;
+}
+h1{
+    text-decoration-line: underline;
+    text-decoration-color: aqua;
+    text-decoration-style: dotted;
+}
+h2{
+    text-decoration-line: overline;
+    text-decoration-color: tomato;
+    text-decoration-style: double;
+    text-transform: capitalize;
+    letter-spacing: 5px;
+    font-size: 2em;
+    border-style: groove;
+    padding: 25px;
+    outline: auto;
+}
+#shams{
+    text-decoration-line: line-through;
+    text-decoration-color: brown;
+    text-decoration-style: wavy;
+}
+#me{
+    text-decoration: none;
+    text-transform: uppercase;
+    border: 2px solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+#ff{
+    text-indent: 60px;
+    line-height: 30px;
+    word-spacing: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+    background-image: url(IMG_4954.PNG);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-variant: normal;
+    background-image: 
+}
+#stella{
+    border: 2px solid;
+}
+#hi{
+    border: 2px solid;
+}
+#glory{
+     border: 2px solid;
+}
+#awe{
+     border: 2px solid;
+}
+footer{
+    border: 2px solid red;
+}
+a:hover, a:active{
+    color:red;
+}
+nav li{
+    display: inline;
+    padding: 40px;
+}
+#stella{
+    width: 25%;
+    float: inline-end;
+}
+#glory{
+    width: 25%;
+    float: inline-end;
+}
+#awe{
+    width: 50%;
+    float: inline-end;
+}

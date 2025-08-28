@@ -1,0 +1,54 @@
+#jasmin{
+    background-color: blue;
+    text-align: center;
+    color: white;
+    padding-bottom: 30px;
+}
+li{
+    display: inline;
+    color: white;
+    text-decoration: none;
+    padding: 30px;
+}
+h1{
+    padding-top: 30px;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: wheat;
+}
+#glory{
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+}
+#david{
+    font-size: 2em;
+    font-weight: bolder;
+}
+#eni{
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    padding: 25px;
+}
+footer{
+    border: none;
+    background-color: blue;
+    padding: 25px;
+    margin-top: 20px;
+    text-align: center;
+}
+#me{
+    font-size: 2em;
+    font-weight: bolder;
+}
+#jjk{
+    text-decoration: none;
+    color: white;
+}
+#menu{
+    text-decoration: none;
+}
